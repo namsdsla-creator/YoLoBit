@@ -1,0 +1,32 @@
+<xml xmlns="https://developers.google.com/blockly/xml" id="toolbox" style="display: none">
+  <category id="test_lib" name="TEST LIB" colour="#FF6F00">
+    <block type="test_hello">
+      <value name="NAME">
+        <shadow type="text">
+          <field name="TEXT">YoloBit</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="test_add">
+      <value name="A">
+        <shadow type="math_number">
+          <field name="NUM">10</field>
+        </shadow>
+      </value>
+      <value name="B">
+        <shadow type="math_number">
+          <field name="NUM">20</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="test_read_pin"></block>
+    <block type="test_blink">
+      <value name="TIMES">
+        <shadow type="math_number">
+          <field name="NUM">3</field>
+        </shadow>
+      </value>
+    </block>
+    <block type="test_temperature"></block>
+  </category>
+</xml>

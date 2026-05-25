@@ -1,0 +1,13 @@
+{
+    "name": "TEST LIB",
+    "description": "Thu vien test mau cho Yolo:Bit",
+    "libs": [
+    ],
+    "blocks": [
+        "definition.js"
+    ],
+    "toolbox": "toolbox.xml",
+    "languages": {
+    },
+    "poster": "poster.png"
+}
