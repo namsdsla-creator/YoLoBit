@@ -72,7 +72,7 @@ Blockly.Blocks['test_temperature'] = {
 Blockly.Python['test_hello'] = function(block) {
   var name = Blockly.Python.valueToCode(block, 'NAME', Blockly.Python.ORDER_ATOMIC);
   if (!name) name = "'World'";
-  var code = 'print("Hello, " + str(' + name + ') + "!")\n';
+  var code = 'display.scroll("Hello, " + str(' + name + ') + "!")\n';
   return code;
 };
 
